@@ -43,15 +43,3 @@ work as-is. You don't need to change them.
 
 *Settings → Advanced → Logging* → set **plugin.azuracastnowplaying** to *Debug*, then look in
 `/var/log/squeezeboxserver/server.log` for lines mentioning AzuraCast.
-
-## Packaging and the plugin repository
-
-`./package.sh` builds `AzuraCastNowPlaying-<version>.zip` and regenerates `repo/repo.xml` with the
-matching version, URL and SHA1. Upload both files to `BASE_URL`, which defaults to
-`https://www.stablescripts.com/lyrion-plugins`. To publish somewhere else, run
-`BASE_URL=https://host/path ./package.sh`.
-
-To release a new version: bump `<version>` in `AzuraCastNowPlaying/install.xml`, run `./package.sh`,
-and upload the new zip and `repo.xml`. Then add
-`https://www.stablescripts.com/lyrion-plugins/repo.xml` under *Settings → Plugins →
-Additional Repositories* in Lyrion.
