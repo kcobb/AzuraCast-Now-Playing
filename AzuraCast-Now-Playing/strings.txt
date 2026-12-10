@@ -1,0 +1,29 @@
+PLUGIN_AZURACASTNOWPLAYING
+	EN	AzuraCast Now Playing
+
+PLUGIN_AZURACASTNOWPLAYING_DESC
+	EN	Shows album artwork, artist, title and album for AzuraCast radio streams (uses the AzuraCast now-playing API), and lets you browse the stations on your AzuraCast servers. Unofficial; not affiliated with the AzuraCast project.
+
+PLUGIN_AZURACASTNOWPLAYING_SERVERS
+	EN	AzuraCast servers
+
+PLUGIN_AZURACASTNOWPLAYING_SERVERS_DESC
+	EN	Optional. One AzuraCast base URL per line (for example https://stream.example.com). Configured servers appear in the AzuraCast radio menu, and every stream URL on these hosts is looked up through the AzuraCast API, including port-style URLs such as http://host:8000/radio.mp3.
+
+PLUGIN_AZURACASTNOWPLAYING_AUTODETECT
+	EN	Auto-detect AzuraCast streams
+
+PLUGIN_AZURACASTNOWPLAYING_AUTODETECT_DESC
+	EN	Treat any stream whose URL looks like an AzuraCast URL (/listen/station/..., /radio/8000/..., /public/station/playlist.pls) as a possible AzuraCast station, even when its server is not listed above. Streams that turn out not to be AzuraCast fall back to the normal metadata.
+
+PLUGIN_AZURACASTNOWPLAYING_NO_SERVERS
+	EN	No AzuraCast servers configured. Add one in Settings > Plugins > AzuraCast Now Playing.
+
+PLUGIN_AZURACASTNOWPLAYING_NO_STATIONS
+	EN	No public stations found on this server.
+
+PLUGIN_AZURACASTNOWPLAYING_ERROR
+	EN	Could not load the station list from this server.
+
+PLUGIN_AZURACASTNOWPLAYING_LIVE
+	EN	Live

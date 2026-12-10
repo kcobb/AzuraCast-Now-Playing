@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<extension>
+	<id>azuracast-nowplaying@lms-community-plugin</id>
+	<name>PLUGIN_AZURACASTNOWPLAYING</name>
+	<module>Plugins::AzuraCastNowPlaying::Plugin</module>
+	<version>1.0.2</version>
+	<description>PLUGIN_AZURACASTNOWPLAYING_DESC</description>
+	<creator>Kendall Cobb</creator>
+	<email>slim@securemx.email</email>
+	<category>radio</category>
+	<defaultState>enabled</defaultState>
+	<icon>plugins/AzuraCastNowPlaying/html/icon.png</icon>
+	<optionsURL>plugins/AzuraCastNowPlaying/settings/basic.html</optionsURL>
+	<targetApplication>
+		<id>Lyrion Music Server</id>
+		<minVersion>8.0</minVersion>
+		<maxVersion>*</maxVersion>
+	</targetApplication>
+</extension>

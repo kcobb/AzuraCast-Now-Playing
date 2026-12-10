@@ -1,0 +1,12 @@
+[% PROCESS settings/header.html %]
+
+	[% WRAPPER setting title="PLUGIN_AZURACASTNOWPLAYING_SERVERS" desc="PLUGIN_AZURACASTNOWPLAYING_SERVERS_DESC" %]
+		<textarea name="servers" id="servers" rows="4" cols="60" class="stdedit" placeholder="https://stream.example.com">[% servers | html %]</textarea>
+	[% END %]
+
+	[% WRAPPER setting title="PLUGIN_AZURACASTNOWPLAYING_AUTODETECT" desc="PLUGIN_AZURACASTNOWPLAYING_AUTODETECT_DESC" %]
+		<input type="checkbox" name="pref_autodetect" id="pref_autodetect" value="1" [% IF prefs.pref_autodetect %]checked="checked"[% END %] />
+		<label for="pref_autodetect">[% "PLUGIN_AZURACASTNOWPLAYING_AUTODETECT" | string %]</label>
+	[% END %]
+
+[% PROCESS settings/footer.html %]
