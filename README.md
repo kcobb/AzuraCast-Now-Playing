@@ -33,11 +33,9 @@ sudo chown -R squeezeboxserver:nogroup /usr/share/squeezeboxserver/Plugins/Azura
 sudo systemctl restart lyrionmusicserver   # or: logitechmediaserver
 ```
 
-Then open *Settings → Plugins*, make sure **AzuraCast Now Playing** is enabled, and optionally add your
-server (e.g. `https://stream.stablescripts.com`) in its settings to get the browse menu.
-
-Existing favorites such as `https://stream.stablescripts.com/listen/lithium/radio.mp3`
-work as-is. You don't need to change them.
+Then open *Settings → Plugins*, make sure **AzuraCast Now Playing** is enabled, 
+Artwork should automatically be displayed for any Azurecast stream. Optionally, add your
+Azurecast server (e.g. `https://myazurecaststream.com`) under **AzuraCast Now Playing/Settings** if Album Artwork does not display.
 
 ## Troubleshooting
 
