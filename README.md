@@ -37,6 +37,9 @@ Then open *Settings → Plugins*, make sure **AzuraCast Now Playing** is enabled
 Artwork should automatically be displayed for any Azurecast stream. Optionally, add your
 AzuraCast server (e.g. `https://host`) under **AzuraCast Now Playing/Settings** if Album Artwork does not display.
 
+<img width="1008" height="543" alt="AzuraCast-Now-Playing_Active" src="https://github.com/user-attachments/assets/a1d2244c-b6a8-4f6c-b7b5-3c9ac38cd675" />
+
+
 ## Troubleshooting
 
 *Settings → Advanced → Logging* → set **plugin.azuracastnowplaying** to *Debug*, then look in
