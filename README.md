@@ -35,7 +35,7 @@ sudo systemctl restart lyrionmusicserver   # or: logitechmediaserver
 
 Then open *Settings → Plugins*, make sure **AzuraCast Now Playing** is enabled, 
 Artwork should automatically be displayed for any Azurecast stream. Optionally, add your
-Azurecast server (e.g. `https://myazurecaststream.com`) under **AzuraCast Now Playing/Settings** if Album Artwork does not display.
+AzuraCast server (e.g. `https://host`) under **AzuraCast Now Playing/Settings** if Album Artwork does not display.
 
 ## Troubleshooting
 
